@@ -73,3 +73,10 @@ npm run preview
 [Operator runbook and safety requirements](docs/NEXUS-SSH-ALPHA-OPERATIONS.md) · [SSH/ADB command-line controller](scripts/nexus-mesh.sh) · [Local alpha math kernels](runtime/alpha-fabric.mjs)
 
 This change is a **draft source implementation**, not an online tunnel, root-enabled phone, live Chromebook-to-A15 session, or authenticated gateway. It requires manual key/fingerprint verification and pairing. It intentionally does not expose the Termux filesystem through the public page URL.
+
+
+## GAIA Nexus Android / Scripture Integration (review branch)
+
+[Secure Termux and Crostini setup](docs/NEXUS-ANDROID-TERMUX-SECURE-SETUP.md) · [GAIA scripture source register](docs/GAIA-SCRIPTURE-REGISTER.md)
+
+The setup guide separates Termux packages from Crostini packages and documents the no-lockfile condition before reproducible npm installation. The scripture register records source provenance and explicitly marks inaccessible AI Studio tabs as metadata-only until their source exports are supplied.
